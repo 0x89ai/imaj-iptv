@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>İmaj IP TV: Android TV ve telefon için IPTV uygulaması, APK indir</title>
+<meta name="description" content="İmaj IP TV (İmaj IPTV) uygulamasını Android telefonuna ya da Android TV'ne indir. Canlı TV, film ve dizi için tek uygulama. Adım adım kurulum anlatımı.">
+<meta name="theme-color" content="#14130F">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="İmaj IP TV">
+<meta property="og:description" content="Telefonda ve televizyonda aynı IPTV uygulaması. İndir, adım adım kur.">
+<link rel="icon" type="image/png" href="dosyalar/simge.png">
+<link rel="preload" href="dosyalar/afisler.webp" as="image">
+<link rel="preload" href="dosyalar/archivo_wide_bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="dosyalar/stil.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"İmaj IP TV","alternateName":["İmaj IPTV","İmaj TV"],"operatingSystem":"Android 7.0+, Android TV","applicationCategory":"MultimediaApplication","inLanguage":"tr","publisher":{"@type":"Organization","name":"İmaj Elektronik"}}
+</script>
+</head>
+<body>
+
+<div class="acilis"><div class="ic">
+  <header class="ust">
+    <span class="ad" role="img" aria-label="İmaj IP TV"><svg viewBox="42 25 24 58" aria-hidden="true"><rect x="42" y="25" width="24" height="17" rx="3.5" fill="#E8452C"/><rect x="45" y="48" width="18" height="35" rx="2.5" fill="#F7F3E6"/></svg><span aria-hidden="true">maj IP TV</span></span>
+    <nav aria-label="Sayfa"><a href="#kurulum">Kurulum</a><a href="#sorular">Sorular</a></nav>
+  </header>
+  <div class="soz">
+    <h1><span>Televizyonda da</span> <span>telefonda da</span> <em>İmaj IP TV</em></h1>
+    <p>Canlı yayın, film ve dizilerini iki ekranda da aynı uygulamayla izle.</p>
+    <div class="eylem">
+      <a class="dugme" id="indir" href="ImajIPTV.apk" download><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0 5-5m-5 5-5-5M5 20h14"/></svg><span>APK indir</span></a>
+      <small>Android 7 ve üstü telefonlar<br>Android TV ve Google TV<span id="boyut"></span></small>
+    </div>
+  </div>
+</div></div>
+
+<main>
+<section class="sahne"><div class="ic">
+  <h2>Uygulamaya göz at</h2>
+  <div class="sekme" role="tablist" aria-label="Ekranlar">
+    <button role="tab" aria-selected="true" aria-controls="ekran" data-resim="tv-ana" data-alt="Televizyonda ana sayfa: canlı yayın ve yeni eklenen filmler" data-metin="Uygulamayı açınca son izlediğin kanal ve yarım kalan film karşına çıkar, kaldığın yerden devam edersin.">Ana sayfa</button>
+    <button role="tab" aria-selected="false" aria-controls="ekran" data-resim="tv-canli" data-alt="Televizyonda kanal listesi, kategoriler ve yayın akışı" data-metin="Kategoriler, kanallar ve yayın akışı yan yana. Kumandada kanal numarasını tuşlayıp doğrudan geçebilirsin.">Canlı TV</button>
+    <button role="tab" aria-selected="false" aria-controls="ekran" data-resim="tv-film" data-alt="Televizyonda film ayrıntı ekranı" data-metin="Beğendiklerini listene ekle. Aramada Türkçe karakter şart değil, &quot;cig&quot; yazınca &quot;Çığ&quot; çıkar.">Filmler</button>
+  </div>
+  <div id="ekran" role="tabpanel" aria-label="Ekran görüntüsü">
+    <p class="aciklama" id="aciklama">Uygulamayı açınca son izlediğin kanal ve yarım kalan film karşına çıkar, kaldığın yerden devam edersin.</p>
+    <div class="cihaz">
+      <div class="tv"><img id="resim" src="dosyalar/tv-ana.webp" width="1600" height="900" alt="Televizyonda ana sayfa: canlı yayın ve yeni eklenen filmler"></div>
+      <div class="tel"><img src="dosyalar/telefon-ana.webp" width="640" height="1387" alt="Telefonda ana sayfa"></div>
+    </div>
+  </div>
+</div></section>
+
+<div class="ic">
+<p class="temsili">Görüntülerdeki kanal, film ve dizi adları temsilidir.</p>
+
+<section class="kurulum" id="kurulum">
+  <div class="bas">
+    <h2>Birkaç dakikada kur</h2>
+    <div class="secim" role="tablist" aria-label="Cihaz">
+      <button role="tab" id="s-tv" aria-selected="true" aria-controls="p-tv">Televizyon</button>
+      <button role="tab" id="s-tel" aria-selected="false" aria-controls="p-tel">Telefon</button>
+    </div>
+  </div>
+  <div id="p-tv" role="tabpanel" aria-labelledby="s-tv">
+    <ol id="usb">
+      <li><b>USB belleğe kopyala</b>APK'yı bu sayfadan bilgisayara indir, USB belleğe at.</li>
+      <li><b>Televizyona tak</b>Play Store'dan bir dosya yöneticisi kur ve USB belleği aç.</li>
+      <li><b>Yükle</b>APK'ya bas. İzin isterse dosya yöneticisine izin verip geri dön.</li>
+      <li><b>Giriş yap</b>Uygulamayı aç, bilgilerini gir ve izlemeye başla.</li>
+    </ol>
+    <div id="downloader" hidden>
+    <div class="kod"><span>Downloader kodu</span><b id="kod"></b></div>
+    <ol>
+      <li><b>Downloader'ı kur</b>Televizyondaki Play Store'da ara. Geliştiricisi AFTVnews olmalı.</li>
+      <li><b>Kodu yaz</b>Downloader'ı aç, yukarıdaki kodu kutuya yaz ve Go'ya bas.</li>
+      <li><b>Yükle</b>Dosya inince Install de. İzin isterse Downloader'a izin verip geri dön.</li>
+      <li><b>Giriş yap</b>Uygulamayı aç, bilgilerini gir ve izlemeye başla.</li>
+    </ol>
+    </div>
+    <p class="not">Ana ekranda görünmezse: Ayarlar, Uygulamalar, Tüm uygulamalar, İmaj IP TV.</p>
+  </div>
+  <div id="p-tel" role="tabpanel" aria-labelledby="s-tel" hidden>
+    <ol>
+      <li><b>APK'yı indir</b>Bu sayfayı telefonunda aç ve APK indir'e dokun.</li>
+      <li><b>Dosyayı aç</b>Bildirimlerde ya da İndirilenler klasöründe bulursun.</li>
+      <li><b>İzin ver ve yükle</b>Telefon sorarsa "Bu kaynaktan izin ver"i aç, geri dönüp Yükle'ye dokun.</li>
+      <li><b>Giriş yap</b>Uygulamayı aç, bilgilerini gir ve izlemeye başla.</li>
+    </ol>
+    <p class="not">Uygulama Play Store'dan inmediği için Android uyarı gösterebilir. Dosyayı yalnızca bu sayfadan indir.</p>
+  </div>
+</section>
+
+<section class="sorular" id="sorular">
+  <h2>Sık sorulanlar</h2>
+  <div>
+    <details><summary>Uygulamanın içinde yayın var mı?</summary><p>Hayır. İmaj IP TV bir oynatıcıdır; içinde kanal, film ya da dizi bulunmaz. İzlemek için yetkili yayın sağlayıcının verdiği giriş bilgileri gerekir.</p></details>
+    <details><summary>Hangi televizyonlarda çalışır?</summary><p>Android TV ya da Google TV kullanan televizyonlarda ve TV kutularında çalışır. Samsung (Tizen) ve LG (webOS) televizyonlara doğrudan kurulmaz, bu televizyonlara takılan bir Android TV kutusunda kullanabilirsin.</p></details>
+    <details><summary>iPhone'da çalışır mı?</summary><p>Hayır, şu an yalnızca Android sürümü var.</p></details>
+    <details><summary>Yeni sürümü nasıl kurarım?</summary><p>APK'yı bu sayfadan yeniden indirip eskisinin üzerine kur. Uygulamayı silmene gerek yok, giriş bilgilerin ve favorilerin kalır.</p></details>
+    <details><summary>"Uygulama yüklenmedi" yazıyor, ne yapmalıyım?</summary><p>Cihazda boş yer olduğundan emin ol ve dosyayı yeniden indir. Yine olmazsa eski sürümü silip tekrar kur; bu durumda yeniden giriş yapman gerekir.</p></details>
+  </div>
+</section>
+</div>
+</main>
+
+<footer><div class="ic"><span class="ad" role="img" aria-label="İmaj IP TV"><svg viewBox="42 25 24 58" aria-hidden="true"><rect x="42" y="25" width="24" height="17" rx="3.5" fill="#E8452C"/><rect x="45" y="48" width="18" height="35" rx="2.5" fill="#F7F3E6"/></svg><span aria-hidden="true">maj IP TV</span></span><span>İmaj Elektronik</span><a href="gizlilik.html">Gizlilik politikası</a></div></footer>
+
+<script>
+// Downloader kodu (go.aftvnews.com'dan alınan rakamlar) tırnakların arasına yazılınca televizyon bölümü
+// USB yerine Downloader ile kurulumu anlatır.
+const DOWNLOADER_KODU = "";
+if (DOWNLOADER_KODU) {
+  document.getElementById("kod").textContent = DOWNLOADER_KODU;
+  document.getElementById("downloader").hidden = false;
+  document.getElementById("usb").hidden = true;
+}
+
+const apk = new URL("ImajIPTV.apk", location.href.split(/[?#]/)[0]);
+
+// Sekmeler: tıklama ve ok tuşları.
+document.querySelectorAll('[role=tablist]').forEach(liste => {
+  const t = [...liste.children];
+  const sec = b => {
+    t.forEach(x => { x.setAttribute("aria-selected", x === b); x.tabIndex = x === b ? 0 : -1; });
+    if (b.dataset.resim) {
+      const r = document.getElementById("resim");
+      r.src = "dosyalar/" + b.dataset.resim + ".webp"; r.alt = b.dataset.alt;
+      document.getElementById("aciklama").textContent = b.dataset.metin;
+    } else t.forEach(x => { document.getElementById(x.getAttribute("aria-controls")).hidden = x !== b; });
+  };
+  t.forEach((b, i) => {
+    b.tabIndex = i ? -1 : 0;
+    b.onclick = () => sec(b);
+    b.onkeydown = e => {
+      const y = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+      if (y) { const n = t[(i + y + t.length) % t.length]; n.focus(); sec(n); }
+    };
+  });
+});
+if (/Android/.test(navigator.userAgent) && !/TV/.test(navigator.userAgent)) document.getElementById("s-tel").click();
+
+// APK henüz yüklenmediyse düğme "Yakında" olur; dosya eklenince kendiliğinden açılır.
+function yakinda() {
+  const d = document.getElementById("indir");
+  d.removeAttribute("href"); d.removeAttribute("download"); d.setAttribute("aria-disabled", "true");
+  d.querySelector("span").textContent = "Yakında";
+}
+if (apk.protocol === "file:") yakinda();
+else fetch(apk, { method: "HEAD", cache: "no-store" }).then(r => {
+  if (r.status === 404) return yakinda();
+  const b = Number(r.headers.get("content-length"));
+  if (r.ok && b > 1e5) document.getElementById("boyut").textContent = " · " + (b / 1e6).toLocaleString("tr", { maximumFractionDigits: 1 }) + " MB";
+}).catch(() => {});
+</script>
+</body>
+</html>
